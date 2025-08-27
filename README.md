@@ -97,6 +97,6 @@ Job-Finder-frontEnd/
 └── README.md
 ```
 
-## License
+## License DMT
 
-This project is licensed under the MIT License.
+This project Made with love by a team of Rihal trainees.
